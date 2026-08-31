@@ -88,7 +88,7 @@
 <body>
 
     <h1>PRIVACY POLICY</h1>
-    <p>Last updated August 20, 2026</p>
+    <p>Last updated August 31, 2026</p>
 
     <p>
         This Privacy Notice for <strong>Lai Qiao(赖巧)</strong> (doing business as <strong>Voice Echo Trans</strong>)
@@ -110,12 +110,21 @@
 
     <div class="local-note">
         <h3>OUR CORE PRIVACY PROMISE / 核心隐私承诺</h3>
-        <p><strong>Voice Echo Trans is designed to process your voice and text locally on your device.</strong> Speech
-            recognition (Vosk / whisper.cpp) and on-device translation / OCR (ML Kit) run entirely on your phone. Your
-            spoken audio and the text you translate are <strong>not uploaded to our servers</strong> for processing.</p>
-        <p><strong>Voice Echo Trans 设计为在您的设备上本地处理语音与文本。</strong> 语音识别（Vosk /
-            whisper.cpp）以及设备端翻译 / OCR（ML Kit）完全在手机本地运行。您说出的语音及您翻译的文本<strong>不会上传到我们的服务器</strong>进行处理。
-        </p>
+        <p><strong>Voice Echo Trans is designed to process your voice and text locally on your device by default.</strong>
+            On-device speech recognition runs via Apple Speech, Google on-device recognition, Vosk, Whisper
+            (sherpa-onnx), or Qwen3-ASR (sherpa-onnx); on-device translation runs via Apple Translation, ML Kit
+            Translate, Gemma, or Hunyuan Hy-MT2; OCR runs via ML Kit — all entirely on your phone. When you use these
+            on-device features, your spoken audio and the text you translate are <strong>not uploaded to our
+                servers</strong>.</p>
+        <p><strong>Cloud features.</strong> The App also offers optional cloud speech recognition and translation powered
+            by third-party providers (Google Cloud, Tencent Cloud, Alibaba Cloud). When you choose a cloud feature (for
+            example, a language not yet available on-device, or the cloud tier), your audio and/or text is sent directly
+            to the selected provider for processing and is <strong>not stored by us</strong>. You can always stay fully
+            on-device.</p>
+        <p><strong>Voice Echo Trans 默认在您的设备上本地处理语音与文本。</strong> 设备端语音识别使用 Apple
+            Speech、Google 端侧识别、Vosk、Whisper（sherpa-onnx）或 Qwen3-ASR（sherpa-onnx）；设备端翻译使用 Apple 翻译、ML
+            Kit Translate、Gemma 或腾讯混元 Hy-MT2；OCR 使用 ML Kit，全部在手机本地完成。使用这些设备端功能时，您说出的语音及您翻译的文本<strong>不会上传到我们的服务器</strong>。</p>
+        <p><strong>云端功能。</strong> App 同时提供可选的云端语音识别与翻译（由 Google Cloud、腾讯云、阿里云提供）。当您选用云端功能（例如某语言尚未支持端侧、或云端档位）时，您的音频及/或文本会直接发送给所选服务商进行处理，<strong>我们不予存储</strong>。您始终可以选择完全在设备端使用。</p>
     </div>
 
     <div class="summary">
@@ -165,7 +174,7 @@
             <li><a href="#section3">WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR PERSONAL INFORMATION?</a></li>
             <li><a href="#section4">WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?</a></li>
             <li><a href="#section5">DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?</a></li>
-            <li><a href="#section7">HOW DO WE HANDLE YOUR SOCIAL LOGINS?</a></li>
+            <li><a href="#section7">HOW DO WE HANDLE THIRD-PARTY ACCOUNTS?</a></li>
             <li><a href="#section8">IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?</a></li>
             <li><a href="#section9">HOW LONG DO WE KEEP YOUR INFORMATION?</a></li>
             <li><a href="#section10">HOW DO WE KEEP YOUR INFORMATION SAFE?</a></li>
@@ -187,33 +196,38 @@
     <p>We collect personal information that you voluntarily provide to us when you register on the Services, express an
         interest in obtaining information about us or our products and Services, when you participate in activities on
         the Services, or otherwise when you contact us.</p>
-    <p><strong>Personal Information Provided by You.</strong> The personal information that we collect depends on the
-        context of your interactions with us and the Services, the choices you make, and the products and features you
-        use. The personal information we collect may include the following:</p>
+    <p><strong>Personal Information Provided by You.</strong> The App does not require you to create an account or user
+        profile, and we do not collect a username. We collect personal information that you voluntarily provide, which
+        may include:</p>
     <ul>
-        <li>email addresses</li>
-        <li>usernames</li>
+        <li>email addresses — only if you contact us (for example, by emailing our support address);</li>
+        <li>the contents of any message, feedback, or support request you send us.</li>
     </ul>
-    <p><strong>Your Voice and Text — Processed On-Device.</strong> When you speak into the app, your microphone audio is
-        captured temporarily and processed locally by our on-device speech recognition engine (Vosk / whisper.cpp). The
-        resulting text is translated on-device using ML Kit. <strong>Neither your raw audio nor the text you translate
-            is transmitted to our servers.</strong> Audio is discarded immediately after recognition; we do not retain
-        voice recordings.</p>
+    <p><strong>Your Voice and Text.</strong> When you use on-device features, your microphone audio is captured
+        temporarily and processed locally by our on-device speech recognition engine (Apple Speech, Google on-device,
+        Vosk, Whisper/sherpa-onnx, or Qwen3-ASR), and the text is translated on-device (Apple Translation, ML Kit,
+        Gemma, or Hunyuan Hy-MT2). <strong>For on-device features, neither your raw audio nor the text you translate is
+            transmitted to our servers</strong>, and audio is discarded immediately after recognition; we do not retain
+        voice recordings. When you use a <strong>cloud</strong> feature, your audio and/or text is transmitted directly
+        to the third-party cloud provider you selected (see "WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?")
+        and is not stored by us.</p>
     <p><strong>Sensitive Information.</strong> We do not process sensitive information.</p>
     <p><strong>Payment Data.</strong> We may collect data necessary to process your payment if you choose to make
         purchases, such as your payment instrument number, and the security code associated with your payment
-        instrument. All payment data is handled and stored by Apple and Google Play. You may find their privacy notice
-        link(s) here: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a> and <a
-            href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
+        instrument. All payment data is handled and stored by Apple, Google Play, and our subscription provider
+        RevenueCat. You may find their privacy notice link(s) here: <a
+            href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a>, <a
+            href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>, and <a
+            href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a>.</p>
     <p><strong>Application Data.</strong> If you use our application(s), we also may collect the following information
         if you choose to provide us with access or permission:</p>
     <ul>
         <li><strong>Mobile Device Access.</strong> We request access to your device's microphone to capture speech for
-            on-device transcription. Microphone audio is used only for local recognition and is not uploaded. You may
-            revoke microphone permission at any time in your device's settings.</li>
-        <li><strong>Push Notifications.</strong> We may request to send you push notifications regarding your account or
-            certain features of the application(s). If you wish to opt out from receiving these types of communications,
-            you may turn them off in your device's settings.</li>
+            recognition. When you use on-device features, microphone audio is used only for local recognition and is not
+            uploaded. You may revoke microphone permission at any time in your device's settings.</li>
+        <li><strong>Device Identifier.</strong> To use cloud features, the App contacts our dispatch gateway to obtain a
+            short-lived device token. We store an anonymous device identifier and the token; we do not link it to your
+            name or email.</li>
     </ul>
     <p>This information is primarily needed to maintain the security and operation of our application(s), for
         troubleshooting, and for our internal analytics and reporting purposes.</p>
@@ -221,8 +235,9 @@
         any changes to such personal information.</p>
 
     <h3>Information automatically collected</h3>
-    <p><strong>In Short:</strong> Some information — such as your Internet Protocol (IP) address and/or device and
-        usage characteristics — is collected automatically, but only for analytics and crash reporting.</p>
+    <p><strong>In Short:</strong> Some information — such as your Internet Protocol (IP) address and device
+        characteristics — is collected automatically when you use cloud features or contact our dispatch gateway, for
+        operating the Services, security, and debugging.</p>
     <p>We automatically collect certain information when you visit, use, or navigate the Services. This information does
         not reveal your specific identity (like your name or contact information) but may include device and usage
         information, such as your IP address, device characteristics, operating system, language preferences, and
@@ -306,17 +321,22 @@
     <h2 id="section4">4. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?</h2>
     <p><strong>In Short:</strong> We may share information in specific situations described in this section and/or with
         the following categories of third parties.</p>
-    <p><strong>We do not share the audio you speak or the text you translate.</strong> Because recognition and
-        translation happen on your device, this content is never sent to us or to any third party.</p>
+    <p><strong>On-device features:</strong> When you use on-device speech recognition and translation, your audio and
+        text are never sent to us or to any third party. <strong>Cloud features:</strong> When you use a cloud feature,
+        your audio and/or text is sent directly to the specific cloud AI provider you selected (listed below) solely to
+        perform the recognition/translation; we do not sell it or use it for advertising.</p>
     <p>The categories of third parties we may share personal information with are as follows:</p>
     <ul>
         <li>Testing Tools</li>
         <li>Website Hosting Service Providers</li>
         <li>Sales &amp; Marketing Tools</li>
         <li>Cloud Computing Services</li>
+        <li>Cloud AI Service Providers — Google Cloud, Tencent Cloud, and Alibaba Cloud; we share your audio and/or text
+            with the specific provider you select only when you use a cloud speech-recognition or translation feature.</li>
         <li>Data Analytics Services</li>
+        <li>Subscription Management — RevenueCat, which processes your subscription and purchase data on our behalf.</li>
         <li>Order Fulfillment Service Providers</li>
-        <li>Payment Processors</li>
+        <li>Payment Processors — Apple and Google (in-app purchases).</li>
         <li>Performance Monitoring Tools</li>
     </ul>
     <p>We also may need to share your personal information in the following situations:</p>
@@ -337,25 +357,31 @@
             href="http://zengfeiyue.github.io/voiceechotrans/cookie-policy.html">http://zengfeiyue.github.io/voiceechotrans/cookie-policy.html</a>.
     </p>
 
-    <h2 id="section7">7. HOW DO WE HANDLE YOUR SOCIAL LOGINS?</h2>
-    <p><strong>In Short:</strong> If you choose to register or log in to our Services using a social media account, we
-        may have access to certain information about you.</p>
-    <p>Our Services may offer you the ability to register and log in using your third-party social media account details
-        (like your Facebook or X logins). Where you choose to do this, we will receive certain profile information about
-        you from your social media provider. We will use the information we receive only for the purposes that are
-        described in this Privacy Notice or that are otherwise made clear to you on the relevant Services.</p>
+    <h2 id="section7">7. HOW DO WE HANDLE THIRD-PARTY ACCOUNTS?</h2>
+    <p><strong>In Short:</strong> The App does not offer social-media or third-party account login, and you do not need
+        an account to use it.</p>
+    <p>We do not provide the ability to register or log in using a third-party social media account (such as Facebook or
+        X). The App operates without a user account; it uses only an anonymous device identifier to enable cloud
+        features. If we introduce social or third-party login in the future, we will update this Privacy Notice.</p>
 
     <h2 id="section8">8. IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?</h2>
     <p><strong>In Short:</strong> We may transfer, store, and process your information in countries other than your own.
     </p>
-    <p>Our servers are located in China and United States. Regardless of your location, please be aware that your
-        information may be transferred to, stored by, and processed by us in our facilities and in the facilities of the
-        third parties with whom we may share your personal information (see "WHEN AND WITH WHOM DO WE SHARE YOUR
-        PERSONAL INFORMATION?" above), including facilities in the United States, and other countries.</p>
+    <p>Our dispatch gateway is operated from servers located in China and the United States. In addition, when you use a
+        cloud feature, your audio and/or text is processed by the selected cloud AI provider (Google Cloud, Tencent
+        Cloud, or Alibaba Cloud) in its own regions. Regardless of your location, please be aware that your information
+        may be transferred to, stored by, and processed by us and by these third parties, including facilities in the
+        United States, China, and other countries.</p>
     <p>If you are a resident in the European Economic Area (EEA), United Kingdom (UK), or Switzerland, then these
         countries may not necessarily have data protection laws or other similar laws as comprehensive as those in your
         country. However, we will take all necessary measures to protect your personal information in accordance with
         this Privacy Notice and applicable law.</p>
+    <p>For transfers of personal information from the EEA, UK, or Switzerland to countries that have not been deemed to
+        provide an adequate level of protection (including China and the United States), we rely on appropriate safeguards
+        such as the European Commission's Standard Contractual Clauses and the UK International Data Transfer Agreement /
+        Addendum (as applicable), or another lawful transfer mechanism under applicable data protection law. Our cloud AI
+        providers (Google Cloud, Tencent Cloud, Alibaba Cloud) and our dispatch gateway are each covered by such
+        safeguards where required.</p>
 
     <h2 id="section9">9. HOW LONG DO WE KEEP YOUR INFORMATION?</h2>
     <p><strong>In Short:</strong> We keep your information for as long as necessary to fulfill the purposes outlined in
@@ -401,10 +427,13 @@
     <p><strong>Opting out of marketing and promotional communications:</strong> You can unsubscribe from our marketing
         and promotional communications at any time by clicking on the unsubscribe link in the emails that we send or by
         contacting us.</p>
+    <p><strong>Complaint to a supervisory authority:</strong> If you are in the EEA, UK, or Switzerland and you believe we
+        have not complied with applicable data protection laws, you have the right to lodge a complaint with your local
+        data protection authority (supervisory authority).</p>
     <h3>Account Information</h3>
-    <p>If you would at any time like to review or change the information in your account or terminate your account, you
-        can log in to your account settings and update your user account. Upon your request to terminate your account,
-        we will deactivate or delete your account and information from our active databases.</p>
+    <p>The App does not use user accounts. If you wish to delete the anonymous device identifier and token we hold, or to
+        request deletion of any personal information we have about you, contact us at quaintlq@icloud.com and we will
+        delete it from our active systems.</p>
     <p>If you have questions or comments about your privacy rights, you may email us at quaintlq@icloud.com.</p>
 
     <h2 id="section13">13. CONTROLS FOR DO-NOT-TRACK FEATURES</h2>
@@ -466,8 +495,8 @@
             </tr>
             <tr>
                 <td>H. Audio, electronic, sensory, or similar information</td>
-                <td>Voice audio captured for on-device recognition (not stored on our servers)</td>
-                <td>NO*</td>
+                <td>Voice audio captured for recognition; for cloud features, audio is transmitted to the cloud provider you selected</td>
+                <td>YES</td>
             </tr>
             <tr>
                 <td>I. Professional or employment-related information</td>
@@ -491,8 +520,9 @@
             </tr>
         </tbody>
     </table>
-    <p>* Your voice audio is captured and processed locally on your device for speech recognition and is not transmitted
-        to or stored on our servers, so it is not "collected" by us as defined under US state privacy laws.</p>
+    <p>* When you use on-device features, your voice audio is captured and processed locally and is not transmitted to or
+        stored on our servers. When you use a cloud feature, the audio is transmitted to the cloud provider you selected
+        (Google Cloud, Tencent Cloud, or Alibaba Cloud) to perform recognition; we do not retain it.</p>
     <p>We have not sold or shared any personal information to third parties for a business or commercial purpose in the
         preceding twelve (12) months.</p>
     <h3>Your Rights</h3>
