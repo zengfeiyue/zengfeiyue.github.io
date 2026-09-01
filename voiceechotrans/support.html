@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>技术支持 / Technical Support — Voice Echo Trans</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: #222;
+        }
+
+        h1 {
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            border-bottom: 1px solid #eee;
+            padding-bottom: 8px;
+            margin-top: 40px;
+        }
+
+        strong {
+            color: #111;
+        }
+
+        .intro {
+            background-color: #f8f8f8;
+            border-left: 4px solid #007bff;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        .table-of-contents ol {
+            padding-left: 20px;
+        }
+
+        .table-of-contents li {
+            margin-bottom: 5px;
+        }
+
+        .table-of-contents a {
+            text-decoration: none;
+            color: #007bff;
+        }
+
+        .table-of-contents a:hover {
+            text-decoration: underline;
+        }
+
+        .faq {
+            border-left: 4px solid #22c55e;
+            background-color: #eefdf3;
+            padding: 12px 16px;
+            margin: 16px 0;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .faq p {
+            margin: 6px 0;
+        }
+
+        .faq .q {
+            font-weight: 700;
+            color: #111;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .contact-box {
+            background-color: #fff7ed;
+            border-left: 4px solid #f59e0b;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        .contact-box a {
+            color: #007bff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>技术支持 / TECHNICAL SUPPORT</h1>
+    <p>Voice Echo Trans · 语音翻译 · 设备端处理优先 / On-device processing first</p>
+
+    <div class="intro">
+        <p><strong>欢迎使用 Voice Echo Trans（语音回声翻译）。</strong>本页面汇总了常见问题、故障排查步骤与联系方式，帮助您快速解决问题。绝大多数语音识别、翻译与 OCR 功能都在您的设备本地完成，因此很多问题都可以通过检查设备设置来解决。</p>
+        <p><strong>Welcome to Voice Echo Trans.</strong> This page collects common questions, troubleshooting steps, and
+            contact details to help you resolve issues quickly. Most speech recognition, translation, and OCR features run
+            entirely on your device, so many problems can be fixed by checking your device settings.</p>
+    </div>
+
+    <div class="table-of-contents">
+        <h2>目录 / TABLE OF CONTENTS</h2>
+        <ol>
+            <li><a href="#section1">快速上手 / GETTING STARTED</a></li>
+            <li><a href="#section2">常见问题 / FREQUENTLY ASKED QUESTIONS</a></li>
+            <li><a href="#section3">故障排查 / TROUBLESHOOTING</a></li>
+            <li><a href="#section4">支持的语言 / SUPPORTED LANGUAGES</a></li>
+            <li><a href="#section5">订阅与退款 / SUBSCRIPTION &amp; REFUND</a></li>
+            <li><a href="#section6">云端功能说明 / CLOUD FEATURES</a></li>
+            <li><a href="#section7">联系我们 / CONTACT US</a></li>
+        </ol>
+    </div>
+
+    <h2 id="section1">1. 快速上手 / GETTING STARTED</h2>
+    <ol>
+        <li><strong>授予麦克风权限 / Microphone permission：</strong>首次使用时，请在系统弹窗中允许 App 访问麦克风。您可随时在系统「设置 → Voice Echo Trans」中重新开启或关闭。</li>
+        <li><strong>选择语言 / Choose languages：</strong>在首页选择「源语言」与「目标语言」。若不确定所说语言，可选择「自动检测 / Auto-detect」。</li>
+        <li><strong>开始说话 / Speak：</strong>点击麦克风按钮开始录音，说完再次点击结束，识别结果会即时显示并翻译。</li>
+        <li><strong>复制与分享 / Copy &amp; share：</strong>长按结果文本可复制，或使用分享按钮发送到其他应用。</li>
+        <li><strong>离线使用 / Offline use：</strong>设备端引擎（如 Apple Speech、ML Kit、Whisper/sherpa-onnx 等）无需联网即可工作；仅当您选择云端档位或使用端侧尚未支持的语言时才需要联网。</li>
+    </ol>
+
+    <h2 id="section2">2. 常见问题 / FREQUENTLY ASKED QUESTIONS</h2>
+
+    <div class="faq">
+        <p class="q">Q：为什么识别不出来或识别很慢？ / Why is recognition failing or slow?</p>
+        <p>A：请确认已授予麦克风权限，并在较安静的环境中使用。若使用端侧引擎，首次运行需下载语言模型，请保持网络畅通。部分低端机型在端侧大模型（如 Gemma、Qwen3-ASR）下可能较慢，可在设置中切换到轻量引擎。</p>
+    </div>
+
+    <div class="faq">
+        <p class="q">Q：我的语音会被上传吗？ / Is my voice uploaded?</p>
+        <p>A：使用设备端功能时，您的语音与文本仅在本地处理，<strong>不会上传到我们的服务器</strong>。仅当您主动选择「云端」档位或某语言端侧暂不支持时，音频/文本会直接发给您所选的云服务商（Google Cloud、腾讯云或阿里云）进行处理，我们不予存储。</p>
+    </div>
+
+    <div class="faq">
+        <p class="q">Q：支持哪些语言？ / Which languages are supported?</p>
+        <p>A：语言支持取决于您当前使用的引擎。设备端引擎（Apple Speech、ML Kit、Vosk、Whisper、Qwen3-ASR 等）支持的语言各不相同；部分小语种仅在云端档位可用。详见下方「支持的语言」。</p>
+    </div>
+
+    <div class="faq">
+        <p class="q">Q：需要登录账号吗？ / Do I need an account?</p>
+        <p>A：不需要。App 不要求注册账号，也不会收集用户名。仅当您使用云端功能时，会生成一个匿名设备标识用于获取临时令牌。</p>
+    </div>
+
+    <div class="faq">
+        <p class="q">Q：免费版和付费版有什么区别？ / Free vs. paid?</p>
+        <p>A：免费层提供有限的每日文本与语音翻译次数（含广告）。订阅标准版、专业版可提升用量上限并去除广告；终身买断版附带月度用量上限。具体以应用内商店展示为准。</p>
+    </div>
+
+    <h2 id="section3">3. 故障排查 / TROUBLESHOOTING</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>现象 / Symptom</th>
+                <th>可能原因 / Likely cause</th>
+                <th>解决方法 / Fix</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>无法录音 / Can't record</td>
+                <td>麦克风权限被拒绝 / Mic permission denied</td>
+                <td>前往系统「设置 → Voice Echo Trans → 麦克风」开启权限。</td>
+            </tr>
+            <tr>
+                <td>识别为空 / Empty result</td>
+                <td>环境噪音大或距离过远 / Noisy environment</td>
+                <td>靠近麦克风、降低背景噪音，或尝试切换识别引擎。</td>
+            </tr>
+            <tr>
+                <td>翻译报错 / Translation error</td>
+                <td>所选语言端侧不支持 / Language not on-device</td>
+                <td>切换到云端档位，或选择端侧已支持的语言组合。</td>
+            </tr>
+            <tr>
+                <td>App 闪退 / App crashes</td>
+                <td>模型下载不完整或内存不足 / Incomplete model / low memory</td>
+                <td>重启 App；在设置中重新下载语言模型；关闭其他后台应用。</td>
+            </tr>
+            <tr>
+                <td>云端功能无响应 / Cloud feature unresponsive</td>
+                <td>网络中断或所选云服务不可用 / Network or provider issue</td>
+                <td>检查网络连接；尝试切换云服务商（Google / 腾讯 / 阿里）。</td>
+            </tr>
+        </tbody>
+    </table>
+    <p>若以上步骤无法解决，请准备以下信息后联系我们：设备型号、系统版本、App 版本、具体复现步骤，以及是否使用端侧/云端功能。</p>
+
+    <h2 id="section4">4. 支持的语言 / SUPPORTED LANGUAGES</h2>
+    <p>Voice Echo Trans 通过多种引擎协作提供语言支持。常见组合（如中↔英、英↔日、英↔西、英↔法、英↔德等）在设备端即可使用；小语种及部分方言建议尝试云端档位。语言列表会随引擎更新而增加，请以应用内可选列表为准。</p>
+    <p>Voice Echo Trans supports languages through multiple engines. Common pairs (e.g., zh↔en, en↔ja, en↔es, en↔fr,
+        en↔de) work on-device; less common languages and some dialects are best handled by the cloud tier. The language
+        list grows with engine updates — please refer to the in-app selector.</p>
+
+    <h2 id="section5">5. 订阅与退款 / SUBSCRIPTION &amp; REFUND</h2>
+    <ul>
+        <li><strong>管理订阅 / Manage subscription：</strong>所有订阅与内购均通过 Apple App Store 或 Google Play 处理。您可在对应商店的「订阅管理」中查看、续费或取消。</li>
+        <li><strong>取消续费 / Cancel renewal：</strong>在到期前于商店内取消即可，当前计费周期结束后不再扣费。</li>
+        <li><strong>申请退款 / Request refund：</strong>退款由应用商店政策决定。请通过 App Store / Google Play 的「报告问题」入口申请；若需协助，可联系我们并提供订单号（Order ID）。</li>
+        <li><strong>支付数据 / Payment data：</strong>我们不直接存储您的支付信息，相关数据处理由 Apple、Google 及订阅服务商 RevenueCat 负责。</li>
+    </ul>
+
+    <h2 id="section6">6. 云端功能说明 / CLOUD FEATURES</h2>
+    <p>云端语音识别与翻译由第三方服务商提供：<strong>Google Cloud、腾讯云、阿里云</strong>。当您选择云端功能时，您的音频及/或文本会直接发送给您所选的服务商进行处理，<strong>我们不予存储</strong>。数据可能会在服务商所在区域（如美国、中国等）处理。您可随时切换回设备端模式以完全避免云端传输。</p>
+    <p>Cloud speech recognition and translation are powered by third-party providers: <strong>Google Cloud, Tencent
+            Cloud, and Alibaba Cloud</strong>. When you use a cloud feature, your audio and/or text is sent directly to
+        the provider you selected for processing and <strong>is not stored by us</strong>. Data may be processed in the
+        provider's regions (e.g., the US, China). You can switch back to on-device mode at any time to avoid cloud
+        transmission entirely.</p>
+
+    <h2 id="section7">7. 联系我们 / CONTACT US</h2>
+    <div class="contact-box">
+        <p>如果本页未能解决您的问题，欢迎随时联系我们的技术支持团队。我们通常会在一个工作日内回复。</p>
+        <p>If this page didn't resolve your issue, please contact our support team. We typically reply within one
+            business day.</p>
+        <p>📧 邮箱 / Email：<a href="mailto:quaintlq@icloud.com">quaintlq@icloud.com</a></p>
+        <p>📮 邮寄 / Mail：</p>
+        <address>
+            Lai Qiao(赖巧)<br>
+            Building 3, 3rd Floor, Room 405<br>
+            Longling Incubation Base, Yuancheng District<br>
+            Heyuan, Guangdong 517000<br>
+            China
+        </address>
+        <p>在邮件中请尽量附上：设备型号、系统版本、App 版本、问题截图或录屏，以及复现步骤，以便我们更快定位。</p>
+        <p>Please include: device model, OS version, app version, screenshots/video, and steps to reproduce.</p>
+    </div>
+
+    <p style="margin-top:40px;color:#888;font-size:14px;">最后更新 / Last updated：September 1, 2026</p>
+
+</body>
+
+</html>
