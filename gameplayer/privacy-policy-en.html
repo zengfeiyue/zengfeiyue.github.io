@@ -85,7 +85,7 @@
 <body>
 
     <h1>PRIVACY POLICY</h1>
-    <p>Last updated August 21, 2026</p>
+    <p>Last updated September 14, 2026</p>
 
     <p>
         This Privacy Notice for <strong>Lai Qiao(赖巧)</strong> (doing business as <strong>Reflex Gym</strong>)
@@ -125,12 +125,13 @@
                 about how we process your information</a>.</p>
         <p><strong>In what situations and with which types of parties do we share personal information?</strong> We may
             share information in specific situations and with specific categories of third parties, such as our cloud
-            data storage provider and, when you have authorized tracking, our advertising partner. <a
-                href="#section4">Learn more about when and with whom we share your personal information</a>.</p>
-        <p><strong>Do we use advertising identifiers?</strong> Our application integrates an advertising SDK. On iOS,
-            we request your permission through the App Tracking Transparency (ATT) prompt before using the advertising
-            identifier (IDFA). If you do not grant permission, we will not use the IDFA. <a href="#section5">Learn
-                more about tracking technologies</a>.</p>
+            data storage provider and our advertising partner. <a href="#section4">Learn more about when and with whom
+                we share your personal information</a>.</p>
+        <p><strong>Do we use advertising identifiers?</strong> Our application integrates an advertising SDK, but we do
+            not use advertising identifiers to track you. On iOS, we do not request App Tracking Transparency (ATT)
+            permission and do not access the advertising identifier (IDFA) &mdash; only non-personalized ads may be
+            shown. On Android, the advertising SDK may use the advertising ID (GAID) to serve personalized or
+            non-personalized ads. <a href="#section5">Learn more about tracking technologies</a>.</p>
         <p><strong>How do we keep your information safe?</strong> We have adequate organizational and technical
             processes and procedures in place to protect your personal information. However, no electronic transmission
             over the internet or information storage technology can be guaranteed to be 100% secure. <a
@@ -192,10 +193,11 @@
         <li><strong>Anonymous device identifier.</strong> We generate a random, anonymous identifier on your device to
             associate your leaderboard entries with you. It does not contain your name, email address, or other
             personally identifiable information.</li>
-        <li><strong>Advertising identifier (IDFA).</strong> Our application integrates an advertising SDK. On iOS, we
-            request your permission through the system App Tracking Transparency (ATT) prompt before accessing the
-            advertising identifier, which is used for personalized advertising and measuring ad performance. If you
-            decline, we do not access it and only non-personalized advertising (if any) may be displayed.</li>
+        <li><strong>Advertising data.</strong> Our application integrates an advertising SDK. On iOS, we do not access
+            the advertising identifier (IDFA) and do not request tracking permission; only non-personalized ads (if
+            any) may be displayed. On Android, the advertising SDK may use the advertising ID (GAID) to serve
+            personalized or non-personalized ads. We do <strong>not</strong> use this data to track you across other
+            companies' apps, websites, or offline properties.</li>
         <li><strong>Log and Usage Data.</strong> Log and usage data is service-related, diagnostic, usage, and
             performance information our servers automatically collect when you access or use our Services. This log data
             may include your IP address, device information, and information about your activity in the Services (such
@@ -226,6 +228,9 @@
             Services safe and secure, including fraud monitoring and prevention.</li>
         <li><strong>To identify usage trends and improve the Services.</strong> We may process information about how you
             use our Services to better understand how they are being used so we can improve them.</li>
+        <li><strong>To display and measure advertising.</strong> We process limited device and usage data to display ads
+            (non-personalized on iOS) and to measure their performance, as described in "DO WE USE COOKIES AND OTHER
+            TRACKING TECHNOLOGIES?".</li>
     </ul>
 
     <h2 id="section3">3. WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR PERSONAL INFORMATION?</h2>
@@ -240,7 +245,7 @@
     <ul>
         <li><strong>Consent.</strong> We may process your information if you have given us permission (i.e., consent) to
             use your personal information for a specific purpose, such as uploading your scores to the global
-            leaderboard or using the advertising identifier. You can withdraw your consent at any time.</li>
+            leaderboard. You can withdraw your consent at any time.</li>
         <li><strong>Performance of a Contract.</strong> We may process your personal information when we believe it is
             necessary to fulfill our contractual obligations to you, including providing our Services.</li>
         <li><strong>Legitimate Interests.</strong> We may process your information when we believe it is reasonably
@@ -283,9 +288,11 @@
     <ul>
         <li><strong>Cloud Data Storage Provider (Supabase).</strong> We use Supabase to store leaderboard entries (your
             player code, country/region flag, scores, and rating) when you have agreed to upload them.</li>
-        <li><strong>Advertising Partner (Google AdMob).</strong> If you have granted tracking permission through the ATT
-            prompt, our advertising SDK may access the advertising identifier to display personalized ads and measure ad
-            performance. If you have not granted permission, only non-personalized advertising may be served.</li>
+        <li><strong>Advertising Partner (Google AdMob).</strong> Our advertising SDK may process device and usage data
+            (such as IP address, device type, and ad interactions) to serve and measure ads. On iOS, ads are
+            non-personalized and we do not access the advertising identifier (IDFA). On Android, the advertising ID
+            (GAID) may be used to serve personalized or non-personalized ads. We do not share your data with data
+            brokers.</li>
         <li>Government Entities (when required by law)</li>
     </ul>
     <p>We also may need to share your personal information in the following situations:</p>
@@ -296,13 +303,14 @@
     </ul>
 
     <h2 id="section5">5. DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?</h2>
-    <p><strong>In Short:</strong> The mobile application itself does not use cookies. We may use advertising identifiers
-        and similar technologies when you grant permission.</p>
-    <p>The Reflex Gym mobile application does not use cookies. On iOS devices, if you grant permission through the App
-        Tracking Transparency (ATT) prompt, our advertising SDK may access the advertising identifier (IDFA) for the
-        purpose of personalized advertising and measuring ad performance. The ATT prompt is shown at the first launch of
-        the application, before any advertising data is collected, and you can change your choice at any time in your
-        device settings (Settings &rarr; Privacy &amp; Security &rarr; Tracking).</p>
+    <p><strong>In Short:</strong> The mobile application itself does not use cookies, and we do not track you across
+        other companies' apps, websites, or offline properties.</p>
+    <p>The Reflex Gym mobile application does not use cookies and does not use tracking technologies to track you across
+        other companies' apps, websites, or offline properties. On iOS, the app does not request App Tracking
+        Transparency (ATT) permission and does not access the advertising identifier (IDFA); only non-personalized
+        advertising may be displayed. On Android, the advertising SDK may use the advertising ID (GAID) to serve
+        personalized or non-personalized ads, in accordance with Google Play's Data Safety requirements. You can reset
+        or delete your advertising ID at any time in your device settings.</p>
 
     <h2 id="section6">6. HOW DO WE HANDLE UPLOADING SCORES TO THE GLOBAL LEADERBOARD?</h2>
     <p><strong>In Short:</strong> We obtain your consent before uploading any score to the global leaderboard, and you
@@ -375,8 +383,8 @@
         information, you have the right to withdraw your consent at any time. In the app, you can:</p>
     <ul>
         <li>Turn off "Upload to Global Leaderboard" in Me &rarr; Settings to stop uploading your scores.</li>
-        <li>Change your tracking choice at any time in your device settings (Settings &rarr; Privacy &amp; Security
-            &rarr; Tracking).</li>
+        <li>On Android, reset or delete your advertising ID in your device settings to limit personalized advertising.
+        </li>
     </ul>
     <p><strong>Account Information.</strong> If you would at any time like to review or change the information in your
         account or terminate your account, please contact us at the details provided below. Upon your request, we will
@@ -392,8 +400,8 @@
         other mechanism that automatically communicates your choice not to be tracked online.</p>
     <p>California law requires us to let you know how we respond to web browser DNT signals. Because there currently is
         not an industry or legal standard for recognizing or honoring DNT signals, we do not respond to them at this
-        time. On iOS, we honor your tracking preference through the App Tracking Transparency prompt, which is shown
-        before any advertising identifier is accessed.</p>
+        time. We do not track users across other companies' apps, websites, or offline properties, and we do not sell
+        your personal information.</p>
 
     <h2 id="section13">13. DO UNITED STATES RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?</h2>
     <p><strong>In Short:</strong> If you are a resident of California, Colorado, Connecticut, Delaware, Florida,
