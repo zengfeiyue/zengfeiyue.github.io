@@ -88,7 +88,7 @@
 <body>
 
     <h1>PRIVACY POLICY</h1>
-    <p>Last updated December 4, 2026</p>
+    <p>Last updated December 12, 2026</p>
 
     <p>
         This Privacy Notice for <strong>Lai Qiao(赖巧)</strong> (doing business as <strong>ChatTranslate</strong>)
@@ -116,13 +116,23 @@
             locally via Apple Translation, ML Kit Translate, Gemma, or Hunyuan Hy-MT2; OCR runs via ML Kit. All
             processing happens on your phone. No audio or text is sent to a model provider or to any other third
             party.</p>
-        <p><strong>No data is uploaded.</strong> Your spoken audio and the text you translate are processed locally and
-            are <strong>never uploaded to our servers or to any third party</strong>. Voice audio is discarded
-            immediately after recognition, and we do not retain voice recordings or translated text.</p>
+        <p><strong>Your audio and text are never uploaded.</strong> Your spoken audio and the text you translate are
+            processed locally and are <strong>never uploaded to our servers or to any third party</strong>. Voice audio
+            is discarded immediately after recognition, and we do not retain voice recordings or translated text.</p>
+        <p><strong>What the App does send.</strong> So that we can manage subscriptions, keep the App stable, and improve
+            it, the App sends a limited set of technical data to Google Firebase (Analytics and Crashlytics) and to
+            RevenueCat, our subscription provider: device model and manufacturer, OS and App version, language and
+            region, CPU core count and total memory, an anonymous installation identifier (a random UUID that is deleted
+            when you uninstall), the Firebase installation ID, a purchase-related app user ID, feature-usage events, and
+            crash/diagnostic logs. Your audio, the text you translate, and your photos never form part of this data. You
+            can turn this collection off in Settings (see Section 1).</p>
         <p><strong>ChatTranslate 完全在您的设备上运行。当前版本仅使用端侧模型，不接入任何第三方 AI 服务。</strong> 语音识别在本地通过
             Apple Speech、Google 端侧识别、Vosk、Whisper（sherpa-onnx）或 Qwen3-ASR（sherpa-onnx）完成；翻译在本地通过 Apple
             翻译、ML Kit Translate、Gemma 或腾讯混元 Hy-MT2 完成；OCR 使用 ML Kit。全部处理均在手机本地完成，音频和文本不会发送给模型提供方或任何第三方。</p>
-        <p><strong>数据完全不上传。</strong> 您说出的语音及您翻译的文本仅在本地处理，<strong>绝不会上传到我们的服务器或任何第三方</strong>。音频在识别后立即丢弃，我们不保留录音或翻译文本。</p>
+        <p><strong>语音与文本完全不上传。</strong> 您说出的语音及您翻译的文本仅在本地处理，<strong>绝不会上传到我们的服务器或任何第三方</strong>。音频在识别后立即丢弃，我们不保留录音或翻译文本。</p>
+        <p><strong>App 会发送哪些数据。</strong> 为了管理订阅、保障稳定性并持续改进，我们会向 Google Firebase（Analytics 与 Crashlytics）以及订阅服务商 RevenueCat
+            发送少量技术数据：设备型号与厂商、系统版本与 App 版本、语言与地区、CPU 核数与内存大小、匿名安装标识（随机 UUID，卸载即删除）、Firebase 安装
+            ID、与购买关联的匿名用户 ID、功能使用事件，以及崩溃/诊断日志。您的声音、翻译文本和照片不在其中。您可随时在「设置」中关闭这类采集（详见第 1 节）。</p>
     </div>
 
     <div class="summary">
@@ -147,7 +157,9 @@
                 information</a>.</p>
         <p><strong>In what situations and with which types of parties do we share personal information?</strong> We do
             not share your voice audio or translated text with anyone. Your audio and text are never sent to a third-party
-            AI provider. <a href="#section4">Learn more about when and with whom we share your personal information</a>.</p>
+            AI provider. Limited identifiers, device information, usage events and crash reports are processed on our
+            behalf by Google Firebase (Analytics, Crashlytics), Google ML Kit and RevenueCat, which act as our service
+            providers. <a href="#section4">Learn more about when and with whom we share your personal information</a>.</p>
         <p><strong>How do we keep your information safe?</strong> We have adequate organizational and technical
             processes and procedures in place to protect your personal information. However, no electronic transmission
             over the internet or information storage technology can be guaranteed to be 100% secure, so we cannot
@@ -190,7 +202,9 @@
     <h2 id="section1">1. WHAT INFORMATION DO WE COLLECT?</h2>
     <h3>Personal information you disclose to us</h3>
     <p><strong>In Short:</strong> The App processes your voice and text entirely on your device. We do not upload your
-        audio or text, and we do not require an account.</p>
+        audio, text, or photos, and we do not require an account. We do automatically receive anonymous identifiers,
+        device and App information, feature-usage events, and crash reports, as described under "Information
+        automatically collected" below.</p>
     <p>We collect personal information that you voluntarily provide to us when you express an interest in obtaining
         information about us or our products and Services, when you participate in activities on the Services, or
         otherwise when you contact us.</p>
@@ -213,33 +227,72 @@
             href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a>, <a
             href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>, and <a
             href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a>.</p>
-    <p><strong>Application Data.</strong> If you use our application(s), we also may collect the following information
-        if you choose to provide us with access or permission:</p>
+    <p><strong>Application Data.</strong> If you use our application(s), we collect the following information. Permissions
+        such as microphone and camera are requested only when you use the related feature:</p>
     <ul>
         <li><strong>Mobile Device Access.</strong> We request access to your device's microphone to capture speech for
             recognition. Microphone audio is used only for local recognition and is never uploaded. You may revoke
             microphone permission at any time in your device's settings.</li>
+        <li><strong>Camera and Photo Library.</strong> If you use photo translation, we ask for access to your camera or
+            photo library so you can capture or pick an image. The image is read by the on-device OCR engine and is
+            processed only on your device; we do not upload your photos. You may revoke these permissions at any time in
+            your device's settings.</li>
+        <li><strong>Identifiers and technical data.</strong> The App generates an anonymous installation identifier (a
+            random UUID) and receives a Firebase installation ID; it also reads device and App information. These are
+            sent to our service providers as described under "Information automatically collected".</li>
     </ul>
-    <p>The App does not use user accounts, anonymous device identifiers, device tokens, or a dispatch gateway. It does
-        not require an internet connection to recognize, translate, or read text.</p>
+    <p>The App does not require a user account and does not use your advertising ID for advertising or cross-app
+        tracking. It does use the anonymous installation identifier described below to group events from the same
+        installation and to keep your subscription linked to this device. Recognition, translation and OCR work offline
+        once the required on-device models are installed.</p>
     <p>All personal information that you provide to us must be true, complete, and accurate, and you must notify us of
         any changes to such personal information.</p>
 
     <h3>Information automatically collected</h3>
-    <p><strong>In Short:</strong> The App does not automatically collect or upload your data. No voice audio, text,
-        IP address, device identifier, log, or usage data is transmitted to us when you use the App.</p>
-    <p>All recognition, translation, and OCR runs locally on your device. We do not operate analytics, logging, or
-        crash-reporting in the App, and we do not collect your IP address, device characteristics, language preferences,
-        or diagnostic data from the App.</p>
+    <p><strong>In Short:</strong> We do not collect your voice, translated text, or photos. The App does automatically
+        send anonymous identifiers, device and App information, feature-usage events and crash reports to our service
+        providers (Google Firebase, Google ML Kit, RevenueCat).</p>
+    <p>Recognition, translation and OCR run on your device. To operate the App, keep subscriptions working, understand
+        which features are used, and diagnose crashes, the App includes the following third-party SDKs, each of which
+        receives data directly from your device:</p>
+    <ul>
+        <li><strong>Anonymous installation identifier.</strong> On first launch the App generates a random UUID, which is
+            not derived from hardware identifiers, and stores it locally. It is used as the Analytics user ID and as an
+            event parameter so that events from one installation can be grouped. Uninstalling the App deletes it.</li>
+        <li><strong>Firebase installation ID.</strong> Firebase assigns an app-instance identifier. It is sent to Google
+            Analytics for Firebase together with events and device information; a copy is also attached to your
+            RevenueCat customer profile so that subscription events can be matched with usage analytics.</li>
+        <li><strong>Device and App information.</strong> Device manufacturer and model, device codename, OS name and
+            version, Android API level, physical-device flag, CPU core count, total memory, App version and build number,
+            package name, language and region, time-zone offset, and build type.</li>
+        <li><strong>Subscription identifier.</strong> RevenueCat receives an app user ID. On Android this ID is derived
+            from <code>Settings.Secure.ANDROID_ID</code> (a device-scoped value that is isolated per app signing key and
+            changes on factory reset); on iOS it is a random UUID kept in the Keychain so that your subscription survives
+            reinstalling the App. RevenueCat also receives purchase and subscription records from Apple or Google.</li>
+        <li><strong>Usage events and diagnostics.</strong> Feature usage (for example a session started, which
+            recognition engine was used, a model was downloaded, membership status changed), crash stack traces,
+            abnormal-exit reports, memory figures, and the screen where an error occurred.</li>
+        <li><strong>Google ML Kit.</strong> The on-device translation and OCR SDKs may collect device information, App
+            information, performance metrics and a per-installation identifier for diagnostics and usage statistics, as
+            described in Google's ML Kit data disclosure.</li>
+    </ul>
+    <p>We do not use the advertising identifier for advertising or cross-app tracking, and the App shows no ads. We do
+        not collect your IP address ourselves; our service providers receive it as part of ordinary network requests,
+        and Google may derive an approximate region from it inside Firebase Analytics.</p>
+    <p><strong>Your control.</strong> Settings includes a data-collection switch. Turning it off stops Firebase Analytics
+        and Crashlytics from initialising on subsequent launches and deletes the locally stored installation identifier
+        and any queued events. Turning it back on starts a new, unrelated installation identifier.</p>
     <p>The App does not use cookies or similar tracking technologies. Our website's cookie notice is available at
         <a href="http://zengfeiyue.github.io/voiceechotrans/cookie-policy.html">http://zengfeiyue.github.io/voiceechotrans/cookie-policy.html</a>.
     </p>
 
     <h3>Information collected from other sources</h3>
-    <p><strong>In Short:</strong> We do not collect information about you from other sources.</p>
-    <p>We do not obtain information about you from analytics providers, data brokers, or other third parties. Payments
-        for in-app purchases are handled directly by Apple, Google Play, and RevenueCat; we do not receive your payment
-        details or purchase records from them.</p>
+    <p><strong>In Short:</strong> We do not buy or obtain personal information about you from data brokers. We receive
+        aggregated analytics reports and subscription status from the service providers described in Section 4.</p>
+    <p>We do not obtain information about you from data brokers or advertising networks. We receive aggregate reports
+        (for example install counts, feature usage and crash rates) from Google Firebase, and subscription status (active,
+        expired, refunded) from RevenueCat. Payments for in-app purchases are handled directly by Apple and Google Play;
+        we do not receive your payment details.</p>
 
     <h2 id="section2">2. HOW DO WE PROCESS YOUR INFORMATION?</h2>
     <p><strong>In Short:</strong> We process your information to provide, improve, and administer our Services,
@@ -250,6 +303,13 @@
         <li><strong>To deliver and facilitate delivery of services to the user.</strong> Speech recognition,
             translation, and OCR are performed entirely on your device; we do not receive or process your audio or text
             for these features.</li>
+        <li><strong>To manage subscriptions and restore purchases.</strong> RevenueCat verifies store receipts, keeps the
+            entitlement state, and links a reinstall on the same device to the existing purchase.</li>
+        <li><strong>To measure usage and improve the App.</strong> We use Firebase Analytics to understand which features
+            are used, how often, and on which devices, so that we can prioritise fixes and improvements. Reports are
+            reviewed in aggregate and are not used for advertising.</li>
+        <li><strong>To diagnose crashes and stability problems.</strong> Crash reports (including native crashes from the
+            on-device engines) and abnormal-exit reports help us find and fix defects.</li>
         <li><strong>To respond to user inquiries/offer support to users.</strong> We may process your information to
             respond to your inquiries and solve any potential issues you might have with the requested service.</li>
         <li><strong>To send administrative information to you.</strong> We may process your information to send you
@@ -299,16 +359,27 @@
     <h2 id="section4">4. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?</h2>
     <p><strong>In Short:</strong> We do not share your voice audio or translated text with anyone. We do not use
         third-party AI providers, and your audio and text never leave your device.</p>
-    <p>Speech recognition, translation, and OCR are performed entirely on your device. Your audio and text are never
-        sent to us or to any third party, including any AI provider. We do not sell your data or use it for
-        advertising.</p>
-    <p>The App does not share personal information with analytics, advertising, performance-monitoring, or cloud AI
-        providers. The only third parties involved in the App are payment and subscription providers that handle
-        purchases you choose to make through the app stores:</p>
+    <p>Speech recognition, translation, and OCR are performed entirely on your device. Your audio, text and photos are
+        never sent to us or to any third party, including any AI provider. We do not sell your data or use it for
+        advertising or cross-app tracking.</p>
+    <p>We do not share data with advertising networks, data brokers, or cloud AI providers. The App uses the following
+        service providers, which process data on our behalf and under contract:</p>
     <ul>
-        <li>Subscription Management — RevenueCat, which processes your subscription and purchase data on our behalf.</li>
-        <li>Payment Processors — Apple and Google (in-app purchases).</li>
+        <li><strong>Subscription management — RevenueCat.</strong> Receives the subscription app user ID described in
+            Section 1, the Firebase installation ID, purchase and subscription records, and basic device/App information.
+            Used to deliver, restore and validate subscriptions.</li>
+        <li><strong>Analytics and crash reporting — Google Firebase (Google Analytics for Firebase, Crashlytics).</strong>
+            Receives the anonymous installation identifier, Firebase installation ID, device and App information, usage
+            events, and crash/diagnostic data. Used for usage measurement and stability.</li>
+        <li><strong>On-device machine learning — Google ML Kit.</strong> The translate and text-recognition SDKs may send
+            device information, App information, performance metrics and a per-installation identifier to Google for
+            diagnostics and usage statistics; the text and images they process stay on your device.</li>
+        <li><strong>Payment processors — Apple and Google.</strong> Handle in-app purchases and subscription billing; we
+            do not receive your card or payment details.</li>
     </ul>
+    <p>These providers may process the data in the United States and other countries where they operate. They are not
+        permitted to use it for their own advertising, and we do not authorise any sale of personal information or
+        sharing for cross-context behavioural advertising.</p>
     <p>We also may need to share your personal information in the following situations:</p>
     <ul>
         <li><strong>Business Transfers.</strong> We may share or transfer your information in connection with, or during
@@ -317,9 +388,12 @@
     </ul>
 
     <h2 id="section5">5. DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?</h2>
-    <p><strong>In Short:</strong> The App does not use cookies or other tracking technologies.</p>
-    <p>The App runs entirely on your device and does not use cookies, web beacons, pixels, analytics SDKs, or similar
-        tracking technologies. It does not track your voice, text, or app usage.</p>
+    <p><strong>In Short:</strong> The App does not use cookies, web beacons or pixels, and does not track you across
+        other apps or websites. It does include Firebase Analytics and Crashlytics, which are not cookie-based.</p>
+    <p>The App does not use cookies, web beacons, pixels or similar tracking technologies. It does include the Firebase
+        Analytics and Crashlytics SDKs, which record the App events, identifiers and device information described in
+        Section 1. These SDKs do not use cookies, and we do not use them to track you across other apps or websites or
+        for advertising. Your voice, translated text and photos are not part of this data.</p>
     <p>Our website may use cookies; details are set out in our Cookie Notice: <a
             href="http://zengfeiyue.github.io/voiceechotrans/cookie-policy.html">http://zengfeiyue.github.io/voiceechotrans/cookie-policy.html</a>.
     </p>
@@ -328,15 +402,22 @@
     <p><strong>In Short:</strong> The App does not offer social-media or third-party account login, and you do not need
         an account to use it.</p>
     <p>We do not provide the ability to register or log in using a third-party social media account (such as Facebook or
-        X). The App operates without a user account, device identifier, or device token, and does not require an internet
-        connection. If we introduce social or third-party login in the future, we will update this Privacy Notice.</p>
+        X). The App operates without a user account; it does use the anonymous installation identifier and the
+        subscription app user ID described in Section 1. Recognition, translation and OCR work offline once the required
+        on-device models are installed. If we introduce social or third-party login in the future, we will update this
+        Privacy Notice.</p>
 
     <h2 id="section8">8. IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?</h2>
     <p><strong>In Short:</strong> Your voice and text are processed only on your device and are never transferred
-        internationally or to any server.</p>
+        internationally or to any server. The anonymous identifiers and usage data described in Section 1 are processed
+        by our service providers in the United States.</p>
     <p>All speech recognition, translation, and OCR runs locally on your device. We do not transfer your audio or text to
         any country, and we do not use cloud AI providers or servers located in China, the United States, or elsewhere
         for these features.</p>
+    <p>The identifiers, device information, usage events and crash reports described in Section 1 are processed by our
+        service providers in the United States and other countries where they operate (Google Firebase and Google ML Kit,
+        RevenueCat, and the app stores). Those transfers are covered by the providers' data processing terms and standard
+        contractual clauses.</p>
     <p>If you choose to contact us by email, the information you send us may be handled in China, where our contact
         address is located. We will take all necessary measures to protect that information in accordance with this
         Privacy Notice and applicable law.</p>
@@ -344,6 +425,11 @@
     <h2 id="section9">9. HOW LONG DO WE KEEP YOUR INFORMATION?</h2>
     <p><strong>In Short:</strong> We keep your information for as long as necessary to fulfill the purposes outlined in
         this Privacy Notice unless otherwise required by law.</p>
+    <p>Retention of the data described in Section 1: the anonymous installation identifier stays on your device until you
+        uninstall the App or turn off data collection in Settings; Firebase Analytics events are kept for the retention
+        period configured in our Firebase project (currently 14 months); Crashlytics crash reports are kept for 90 days;
+        RevenueCat keeps purchase and subscription records for as long as needed to provide the subscription and to meet
+        tax and accounting obligations.</p>
     <p>We will only keep your personal information for as long as it is necessary for the purposes set out in this
         Privacy Notice, unless a longer retention period is required or permitted by law. Voice audio and translated
         text are processed only on your device and are never received or retained by us.</p>
@@ -387,10 +473,13 @@
     <p><strong>Complaint to a supervisory authority:</strong> If you are in the EEA, UK, or Switzerland and you believe we
         have not complied with applicable data protection laws, you have the right to lodge a complaint with your local
         data protection authority (supervisory authority).</p>
-    <h3>Account Information</h3>
-    <p>The App does not use user accounts, anonymous device identifiers, or device tokens. To request deletion of any
-        personal information you have voluntarily sent us by email, contact us at quaintlq@icloud.com and we will delete
-        it from our active systems.</p>
+    <h3>Account Information and Identifiers</h3>
+    <p>The App does not use a user account. It does use the anonymous installation identifier and the subscription app
+        user ID described in Section 1. To stop analytics and crash collection and delete the locally stored installation
+        identifier, open Settings and turn off data collection; uninstalling the App also removes it. To request deletion
+        of usage or subscription data already held by our service providers, or of any personal information you have
+        voluntarily sent us by email, contact us at quaintlq@icloud.com and we will delete it from our active systems and
+        instruct the relevant provider to delete it.</p>
     <p>If you have questions or comments about your privacy rights, you may email us at quaintlq@icloud.com.</p>
 
     <h2 id="section13">13. CONTROLS FOR DO-NOT-TRACK FEATURES</h2>
@@ -417,7 +506,9 @@
         <tbody>
             <tr>
                 <td>A. Identifiers</td>
-                <td>Your email address, only if you contact us. No device identifier or device token is used</td>
+                <td>Anonymous installation identifier (random UUID), Firebase installation ID, and a subscription app
+                    user ID derived from a device-scoped identifier (ANDROID_ID on Android, a Keychain-stored UUID on
+                    iOS); your email address, only if you contact us</td>
                 <td>YES</td>
             </tr>
             <tr>
@@ -442,8 +533,9 @@
             </tr>
             <tr>
                 <td>F. Internet or other similar network activity</td>
-                <td>Not collected by the App; no browsing, search, or usage tracking</td>
-                <td>NO</td>
+                <td>App usage events (feature usage, sessions, model downloads, membership status) sent to Firebase
+                    Analytics; no browsing or search history</td>
+                <td>YES</td>
             </tr>
             <tr>
                 <td>G. Geolocation data</td>
@@ -467,7 +559,7 @@
             </tr>
             <tr>
                 <td>K. Inferences drawn from collected personal information</td>
-                <td>No usage data is collected; no profiles or preference summaries are created</td>
+                <td>No profiles or preference summaries are created from the usage events we receive</td>
                 <td>NO</td>
             </tr>
             <tr>
@@ -480,8 +572,9 @@
     <p>* Your voice audio is captured and processed locally on your device and is never transmitted to or stored on our
         servers. It is discarded immediately after recognition. No audio or text is sent to any third-party AI
         provider.</p>
-    <p>We have not sold or shared any personal information to third parties for a business or commercial purpose in the
-        preceding twelve (12) months.</p>
+    <p>We have not sold personal information and have not shared it for cross-context behavioural advertising in the
+        preceding twelve (12) months. The service providers listed in Section 4 process identifiers, usage and
+        subscription data on our behalf under contract.</p>
     <h3>Your Rights</h3>
     <p>You have rights under certain US state data protection laws, including the right to know, access, correct,
         delete, and obtain a copy of your personal data, and the right to opt out of the sale or sharing of your
